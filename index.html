@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Kigali Elegant Rentals</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+    }
+
+    body{
+      background:#f8f5ef;
+      color:#222;
+    }
+
+    header{
+      background:#000;
+      color:white;
+      padding:20px 8%;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      position:sticky;
+      top:0;
+      z-index:1000;
+    }
+
+    .logo{
+      font-size:28px;
+      font-weight:700;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin-left:25px;
+      font-size:15px;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#d4af37;
+    }
+
+    .hero{
+      height:90vh;
+      background:
+      linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)),
+      url('https://i.pinimg.com/originals/e9/da/f8/e9daf8b74cdf4881d1f5f3b55e17dbbc.jpg');
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+      color:white;
+      padding:20px;
+    }
+
+    .hero-content h1{
+      font-size:65px;
+      margin-bottom:20px;
+    }
+
+    .hero-content p{
+      font-size:20px;
+      margin-bottom:10px;
+    }
+
+    .section{
+      padding:70px 8%;
+    }
+
+    .section-title{
+      text-align:center;
+      font-size:40px;
+      margin-bottom:50px;
+      color:#111;
+    }
+
+    .category-title{
+      margin:40px 0 20px;
+      font-size:28px;
+      color:#222;
+    }
+
+    .products{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:30px;
+    }
+
+    .card{
+      background:white;
+      border-radius:20px;
+      overflow:hidden;
+      box-shadow:0 5px 20px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-10px);
+    }
+
+    .card img{
+      width:100%;
+      height:350px;
+      object-fit:cover;
+    }
+
+    .card-content{
+      padding:20px;
+    }
+
+    .card-content h3{
+      margin-bottom:10px;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:15px;
+      background:#000;
+      color:white;
+      padding:12px 20px;
+      border:none;
+      border-radius:10px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    .btn:hover{
+      background:#d4af37;
+      color:black;
+    }
+
+    .contact{
+      background:#111;
+      color:white;
+      text-align:center;
+      padding:50px 20px;
+    }
+
+    .contact h2{
+      margin-bottom:20px;
+      font-size:35px;
+    }
+
+    .modal{
+      position:fixed;
+      top:0;
+      left:0;
+      width:100%;
+      height:100%;
+      background:rgba(0,0,0,0.7);
+      display:none;
+      justify-content:center;
+      align-items:center;
+      z-index:9999;
+    }
+
+    .modal-content{
+      background:white;
+      width:90%;
+      max-width:500px;
+      padding:30px;
+      border-radius:20px;
+      position:relative;
+    }
+
+    .close{
+      position:absolute;
+      top:15px;
+      right:20px;
+      font-size:28px;
+      cursor:pointer;
+    }
+
+    .modal-content input,
+    .modal-content textarea{
+      width:100%;
+      padding:12px;
+      margin:10px 0;
+      border:1px solid #ccc;
+      border-radius:10px;
+    }
+
+    footer{
+      background:#000;
+      color:white;
+      text-align:center;
+      padding:20px;
+    }
+
+    @media(max-width:768px){
+
+      .hero-content h1{
+        font-size:40px;
+      }
+
+      nav{
+        display:none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+
+  <div class="logo">Kigali Elegant Rentals</div>
+
+  <nav>
+    <a href="#wedding">Wedding</a>
+    <a href="#funeral">Funeral</a>
+    <a href="#events">Events & Decor</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+</header>
+
+<section class="hero">
+
+  <div class="hero-content">
+    <h1>Luxury Cultural Fashion</h1>
+
+    <p>Wedding • Funeral • Events & Decor</p>
+
+    <p>Kigali City Market</p>
+
+    <p>0788269607</p>
+  </div>
+
+</section>
+
+<!-- WEDDING -->
+
+<section class="section" id="wedding">
+
+  <h2 class="section-title">Wedding Collection</h2>
+
+  <h3 class="category-title">Men - Imikenyero & Traditional</h3>
+
+  <div class="products">
+
+    <div class="card">
+      <img src="https://i.pinimg.com/originals/e9/da/f8/e9daf8b74cdf4881d1f5f3b55e17dbbc.jpg">
+
+      <div class="card-content">
+        <h3>Traditional Imikenyero</h3>
+
+        <p>Elegant Rwandan traditional wedding style.</p>
+
+        <button class="btn" onclick="openModal('Traditional Imikenyero')">
+          Book Now
+        </button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1593032465171-8bd4f4c2f5aa?q=80&w=1200&auto=format&fit=crop">
+
+      <div class="card-content">
+        <h3>Luxury Wedding Suit</h3>
+
+        <p>Modern wedding suits for men.</p>
+
+        <button class="btn" onclick="openModal('Luxury Wedding Suit')">
+          Book Now
+        </button>
+      </div>
+    </div>
+
+  </div>
+
+  <h3 class="category-title">Women - Imikenyero & Dresses</h3>
+
+  <div class="products">
+
+    <div class="card">
+      <img src="https://i.pinimg.com/originals/4e/71/86/4e71868113897a89c3117518ffa8598e.jpg">
+
+      <div class="card-content">
+        <h3>Women Imikenyero</h3>
+
+        <p>Beautiful traditional wedding outfit.</p>
+
+        <button class="btn" onclick="openModal('Women Imikenyero')">
+          Book Now
+        </button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=1200&auto=format&fit=crop">
+
+      <div class="card-content">
+        <h3>Luxury Wedding Dress</h3>
+
+        <p>Elegant dresses for weddings.</p>
+
+        <button class="btn" onclick="openModal('Luxury Wedding Dress')">
+          Book Now
+        </button>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FUNERAL -->
+
+<section class="section" id="funeral">
+
+  <h2 class="section-title">Funeral Collection</h2>
+
+  <div class="products">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?q=80&w=1200&auto=format&fit=crop">
+
+      <div class="card-content">
+        <h3>Black Funeral Suit</h3>
+
+        <p>Elegant respectful funeral suit.</p>
+
+        <button class="btn" onclick="openModal('Black Funeral Suit')">
+          Book Now
+        </button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://i.pinimg.com/736x/9b/80/8f/9b808ff5a12a8822cc9b302710f62762.jpg">
+
+      <div class="card-content">
+        <h3>Funeral Imikenyero</h3>
+
+        <p>Traditional funeral wear.</p>
+
+        <button class="btn" onclick="openModal('Funeral Imikenyero')">
+          Book Now
+        </button>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- EVENTS -->
+
+<section class="section" id="events">
+
+  <h2 class="section-title">Events & Decor</h2>
+
+  <div class="products">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=1200&auto=format&fit=crop">
+
+      <div class="card-content">
+        <h3>Save The Date</h3>
+
+        <button class="btn" onclick="openModal('Save The Date')">
+          Book Now
+        </button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?q=80&w=1200&auto=format&fit=crop">
+
+      <div class="card-content">
+        <h3>Bridal Shower</h3>
+
+        <button class="btn" onclick="openModal('Bridal Shower')">
+          Book Now
+        </button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=1200&auto=format&fit=crop">
+
+      <div class="card-content">
+        <h3>Proposal Setup</h3>
+
+        <button class="btn" onclick="openModal('Proposal Setup')">
+          Book Now
+        </button>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+  <h2>Contact Us</h2>
+
+  <p>Phone: 0788269607</p>
+
+  <p>Location: Kigali City Market</p>
+
+  <p>Open Daily</p>
+
+</section>
+
+<!-- MODAL -->
+
+<div class="modal" id="bookingModal">
+
+  <div class="modal-content">
+
+    <span class="close" onclick="closeModal()">&times;</span>
+
+    <h2>Booking Form</h2>
+
+    <form action="https://formsubmit.co/murigandejosephwilson@gmail.com" method="POST">
+
+      <input type="hidden" name="product" id="selectedProduct">
+
+      <input type="text" name="name" placeholder="Full Name" required>
+
+      <input type="tel" name="phone" placeholder="Phone Number" required>
+
+      <input type="email" name="email" placeholder="Email" required>
+
+      <input type="date" name="date" required>
+
+      <textarea name="message" rows="5" placeholder="Message"></textarea>
+
+      <button class="btn" type="submit">
+        Send Booking
+      </button>
+
+    </form>
+
+  </div>
+
+</div>
+
+<footer>
+  © 2026 Kigali Elegant Rentals
+</footer>
+
+<script>
+
+  const modal = document.getElementById("bookingModal");
+
+  function openModal(productName){
+
+    modal.style.display = "flex";
+
+    document.getElementById("selectedProduct").value = productName;
+  }
+
+  function closeModal(){
+    modal.style.display = "none";
+  }
+
+  window.onclick = function(e){
+
+    if(e.target === modal){
+      closeModal();
+    }
+  }
+
+</script>
+
+</body>
+</html>
